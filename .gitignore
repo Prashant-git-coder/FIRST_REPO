@@ -1,3 +1,18 @@
 FCPROD_DB_CONFIG.txt
 FCPROD_DB_PASS.txt
 Git-Github-Gitlab-SESSION.txt
+
+# Node.js dependencies
+node_modules/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+*.log
+
+# Oracle Instant Client
+oracle-instantclient/
