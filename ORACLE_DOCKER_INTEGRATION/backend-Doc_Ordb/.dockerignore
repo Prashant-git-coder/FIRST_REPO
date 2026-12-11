@@ -6,3 +6,4 @@ npm-debug.log
 .env
 .env.*
 oracle-instantclient/lib/
+k8s-YAML-learning/manifests

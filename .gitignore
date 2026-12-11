@@ -16,3 +16,6 @@ npm-debug.log*
 
 # Oracle Instant Client
 oracle-instantclient/
+
+## # Kubernetes manifests
+k8s-YAML-learning/manifests
